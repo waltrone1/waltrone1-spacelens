@@ -95,12 +95,21 @@ Current version:
 
 ## Download
 
-<a href="https://apps.microsoft.com/detail/9nl0wmhp70xg">
-  <img
-    src="https://store-images.s-microsoft.com/image/apps.22118.9007199266252480.94f4e265-68d4-4ddc-a67b-b29c8d3021c8.b7a74ad0-b289-4f03-9d22-25f77151ffa1"
-    alt="Download waltrone1 SpaceLens from the Microsoft Store"
-    width="180">
-</a>
+<p>
+  <a href="https://apps.microsoft.com/detail/9nl0wmhp70xg?mode=direct">
+    <img
+      src="https://get.microsoft.com/images/en-us%20dark.svg"
+      alt="Download waltrone1 SpaceLens from the Microsoft Store"
+      height="52">
+  </a>
+  &nbsp;
+  <a href="https://github.com/waltrone1/waltrone1-spacelens/releases/latest">
+    <img
+      src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png"
+      alt="Download waltrone1 SpaceLens from GitHub Releases"
+      height="52">
+  </a>
+</p>
 
 You can download **waltrone1 SpaceLens** from the Microsoft Store or from the GitHub Releases section.
 
