@@ -98,23 +98,19 @@ Current version:
 <p>
   <a href="https://apps.microsoft.com/detail/9nl0wmhp70xg?mode=direct">
     <img
-      src="https://get.microsoft.com/images/en-us%20dark.svg"
-      alt="Download waltrone1 SpaceLens from the Microsoft Store"
-      height="52">
+      src="https://img.shields.io/badge/Microsoft%20Store-Download-blue?logo=microsoft&logoColor=white"
+      alt="Microsoft Store"
+      height="36">
   </a>
-  &nbsp;
   <a href="https://github.com/waltrone1/waltrone1-spacelens/releases/latest">
     <img
-      src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png"
-      alt="Download waltrone1 SpaceLens from GitHub Releases"
-      height="52">
+      src="https://img.shields.io/badge/GitHub-Releases-181717?logo=github&logoColor=white"
+      alt="GitHub Releases"
+      height="36">
   </a>
 </p>
 
 You can download **waltrone1 SpaceLens** from the Microsoft Store or from the GitHub Releases section.
-
-- [Download from the Microsoft Store](https://apps.microsoft.com/detail/9nl0wmhp70xg)
-- [Download the latest GitHub Release](https://github.com/waltrone1/waltrone1-spacelens/releases/latest)
 
 A Gumroad download page may also be available for users who prefer a simple download option or want to support the project voluntarily.
 
