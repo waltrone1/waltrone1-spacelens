@@ -1,5 +1,14 @@
 # waltrone1 SpaceLens
 
+<p>
+  <a href="https://github.com/waltrone1/waltrone1-spacelens/releases/latest">
+    <img alt="GitHub Release" src="https://img.shields.io/github/v/release/waltrone1/waltrone1-spacelens?label=GitHub%20Release">
+  </a>
+  <a href="https://apps.microsoft.com/detail/9nl0wmhp70xg">
+    <img alt="Microsoft Store" src="https://img.shields.io/badge/Microsoft%20Store-Download-blue?logo=microsoft">
+  </a>
+</p>
+
 **waltrone1 SpaceLens** is a free Windows storage analysis and reporting tool by **WALTRONE**.
 
 It helps you analyze folders, drives and UNC paths, showing where storage space is used and which folders, files and categories take up the most space.
@@ -86,7 +95,17 @@ Current version:
 
 ## Download
 
-You can download the latest release from the GitHub Releases section.
+<a href="https://apps.microsoft.com/detail/9nl0wmhp70xg">
+  <img
+    src="https://store-images.s-microsoft.com/image/apps.22118.9007199266252480.94f4e265-68d4-4ddc-a67b-b29c8d3021c8.b7a74ad0-b289-4f03-9d22-25f77151ffa1"
+    alt="Download waltrone1 SpaceLens from the Microsoft Store"
+    width="180">
+</a>
+
+You can download **waltrone1 SpaceLens** from the Microsoft Store or from the GitHub Releases section.
+
+- [Download from the Microsoft Store](https://apps.microsoft.com/detail/9nl0wmhp70xg)
+- [Download the latest GitHub Release](https://github.com/waltrone1/waltrone1-spacelens/releases/latest)
 
 A Gumroad download page may also be available for users who prefer a simple download option or want to support the project voluntarily.
 
