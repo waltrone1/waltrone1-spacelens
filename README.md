@@ -101,7 +101,6 @@ Current version:
     alt="Download waltrone1 SpaceLens from the Microsoft Store"
     width="180">
 </a>
-
 You can download **waltrone1 SpaceLens** from the Microsoft Store or from the GitHub Releases section.
 
 - [Download from the Microsoft Store](https://apps.microsoft.com/detail/9nl0wmhp70xg)
