@@ -3,8 +3,8 @@
 <p>
   <a href="https://apps.microsoft.com/detail/9nl0wmhp70xg" style="text-decoration: none; border-bottom: none;"><img alt="Microsoft Store Download" src="https://img.shields.io/badge/Microsoft%20Store-Download-blue?logo=microsoft" style="vertical-align: middle; border: 0;"></a>
   <a title="waltrone1-SpaceLens, Download bei heise" href="https://www.heise.de/download/product/waltrone1-spacelens" style="text-decoration: none; border-bottom: none;"><img alt="heise Download" title="waltrone1-SpaceLens, Download bei heise" src="https://img.shields.io/badge/heise-Download-blue" style="vertical-align: middle; border: 0;"></a>
-</p>  
   <a href="https://github.com/waltrone1/waltrone1-spacelens/releases/latest" style="text-decoration: none; border-bottom: none;"><img alt="GitHub Release" src="https://img.shields.io/github/v/release/waltrone1/waltrone1-spacelens?label=GitHub%20Release" style="vertical-align: middle; border: 0;"></a>
+</p> 
 
 **waltrone1 SpaceLens** is a free Windows storage analysis and reporting tool by **WALTRONE**.
 
