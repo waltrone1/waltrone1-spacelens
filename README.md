@@ -4,8 +4,14 @@
   <a href="https://github.com/waltrone1/waltrone1-spacelens/releases/latest">
     <img alt="GitHub Release" src="https://img.shields.io/github/v/release/waltrone1/waltrone1-spacelens?label=GitHub%20Release">
   </a>
+
   <a href="https://apps.microsoft.com/detail/9nl0wmhp70xg">
     <img alt="Microsoft Store" src="https://img.shields.io/badge/Microsoft%20Store-Download-blue?logo=microsoft">
+  </a>
+
+  <a href="https://www.heise.de/download/product/waltrone1-spacelens">
+    <img alt="heise Download"
+         src="https://www.heise.de/software/icons/download_logo2.png">
   </a>
 </p>
 
