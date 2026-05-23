@@ -11,7 +11,6 @@
 
   <a href="https://www.heise.de/download/product/waltrone1-spacelens">
     <img alt="heise Download"
-         src="https://www.heise.de/software/icons/download_logo2.png">
   </a>
 </p>
 
