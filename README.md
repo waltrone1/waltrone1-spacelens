@@ -1,4 +1,4 @@
-# waltrone1 SpaceLens
+# WALTRONE SpaceLens
 
 <p>
   <a href="https://apps.microsoft.com/detail/9nl0wmhp70xg" style="text-decoration: none; border-bottom: none;"><img alt="Microsoft Store Download" src="https://img.shields.io/badge/Microsoft%20Store-Download-blue?logo=microsoft" style="vertical-align: middle; border: 0;"></a>
