@@ -1,10 +1,10 @@
 # waltrone1 SpaceLens
 
 <p>
-  <a href="https://github.com/waltrone1/waltrone1-spacelens/releases/latest" style="text-decoration: none; border-bottom: none;"><img alt="GitHub Release" src="https://img.shields.io/github/v/release/waltrone1/waltrone1-spacelens?label=GitHub%20Release" style="vertical-align: middle; border: 0;"></a>
   <a href="https://apps.microsoft.com/detail/9nl0wmhp70xg" style="text-decoration: none; border-bottom: none;"><img alt="Microsoft Store Download" src="https://img.shields.io/badge/Microsoft%20Store-Download-blue?logo=microsoft" style="vertical-align: middle; border: 0;"></a>
   <a title="waltrone1-SpaceLens, Download bei heise" href="https://www.heise.de/download/product/waltrone1-spacelens" style="text-decoration: none; border-bottom: none;"><img alt="heise Download" title="waltrone1-SpaceLens, Download bei heise" src="https://img.shields.io/badge/heise-Download-blue" style="vertical-align: middle; border: 0;"></a>
-</p>
+</p>  
+  <a href="https://github.com/waltrone1/waltrone1-spacelens/releases/latest" style="text-decoration: none; border-bottom: none;"><img alt="GitHub Release" src="https://img.shields.io/github/v/release/waltrone1/waltrone1-spacelens?label=GitHub%20Release" style="vertical-align: middle; border: 0;"></a>
 
 **waltrone1 SpaceLens** is a free Windows storage analysis and reporting tool by **WALTRONE**.
 
@@ -93,10 +93,11 @@ Current version:
 ## Download
 
 <p>
-  <a href="https://github.com/waltrone1/waltrone1-spacelens/releases/latest" title="GitHub waltrone1-SpaceLens" style="text-decoration: none; border-bottom: none;"><img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub waltrone1-SpaceLens" height="52" style="vertical-align: middle; border: 0;"></a>
   <a href="https://apps.microsoft.com/detail/9nl0wmhp70xg?mode=direct" title="Microsoft Store" style="text-decoration: none; border-bottom: none;"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Microsoft Store" height="52" style="vertical-align: middle; border: 0;"></a>
   <a title="waltrone1-SpaceLens, Download bei heise" href="https://www.heise.de/download/product/waltrone1-spacelens" style="text-decoration: none; border-bottom: none;"><img alt="waltrone1-SpaceLens, Download bei heise" title="waltrone1-SpaceLens, Download bei heise" src="https://www.heise.de/software/icons/download_logo2.png" height="52" style="vertical-align: middle; border: 0;"></a>
+  <a href="https://github.com/waltrone1/waltrone1-spacelens/releases/latest" title="GitHub waltrone1-SpaceLens" style="text-decoration: none; border-bottom: none;"><img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub waltrone1-SpaceLens" height="52" style="vertical-align: middle; border: 0;"></a>
 </p>
+
 
 You can download **waltrone1 SpaceLens** from GitHub Releases, from the Microsoft Store or from heise Download.
 
