@@ -1,80 +1,84 @@
-# Usage Guide
+# WALTRONE SpaceLens – Usage Guide
 
-This document explains the basic usage of **waltrone1 SpaceLens**.
+**Version 1.1.7.0**
 
-waltrone1 SpaceLens is a Windows storage analysis tool by **WALTRONE**.
-
-It helps users, admins and technicians scan folders, drives and UNC network paths to better understand where storage space is used.
-
-The tool can help identify large files, large folders, file type categories, duplicate files and exportable reports for cleanup planning, documentation and technical review.
+**Powerful · Simple · Secure · Independent · Connected**
 
 ---
 
-## Basic Usage
+## 1. Introduction
 
-1. Download the latest release.
-2. Extract the ZIP file completely.
-3. Start the application.
-4. Select a drive, folder or UNC path.
-5. Start the scan.
-6. Review the scan results.
-7. Check largest folders and largest files.
-8. Review file categories.
-9. Run duplicate detection if needed.
-10. Export a report or data file if required.
-11. Decide manually which files or folders should be cleaned up, archived or moved.
+WALTRONE SpaceLens is a free Windows storage analysis
+and reporting tool developed by WALTRONE.
+
+It helps users, administrators and IT technicians
+understand storage usage, identify large files and
+folders, analyze file categories and detect duplicates.
+
+The application is designed for local drives, external
+storage, folders and UNC network paths.
 
 ---
 
-## Start the Application
+## 2. Download and Installation
 
-After downloading the release package, extract the ZIP file completely.
+Download WALTRONE SpaceLens from an official
+distribution channel:
 
-Start the application by running:
+- [Microsoft Store](https://apps.microsoft.com/detail/9nl0wmhp70xg)
+- [GitHub Releases](https://github.com/waltrone1/waltrone1-spacelens/releases)
+- [heise Download](https://www.heise.de/download/product/waltrone1-spacelens)
+- [WALTRONE Website](https://waltrone.de/)
 
-```text
-waltrone1-SpaceLens.exe
-```
+### Microsoft Store
 
-If you run the tool from source, start it with:
+1. Open the Microsoft Store.
+2. Search for WALTRONE SpaceLens.
+3. Install the application.
+4. Launch SpaceLens from the Windows Start menu.
 
-```text
-python run.py
-```
+### GitHub Releases
 
-Depending on your environment, Python dependencies may need to be installed first:
+1. Open the official GitHub Releases page.
+2. Select the appropriate release package.
+3. Follow the installation instructions provided
+   with the release.
+4. Start WALTRONE SpaceLens.
 
-```text
-pip install -r requirements.txt
-```
+Always check the version and release information.
 
----
-
-## Main Workflow
-
-The typical workflow is:
-
-1. Start waltrone1 SpaceLens.
-2. Select a scan target.
-3. Start the scan.
-4. Wait until the scan is finished.
-5. Review the summary.
-6. Check the folder tree.
-7. Review the largest folders.
-8. Review the largest files.
-9. Check file type categories.
-10. Use the graphical overview if needed.
-11. Run duplicate detection if required.
-12. Export HTML, CSV or JSON results for documentation.
-13. Decide manually what should be cleaned up or archived.
+WinGet distribution is planned and will be announced
+after successful package approval.
 
 ---
 
-## Scan Targets
+## 3. Main Interface
 
-waltrone1 SpaceLens can scan different types of locations.
+![Main overview](../screenshots/01-overview.png)
 
-Supported examples:
+The main interface provides:
+
+- Quick drive selection
+- Manual path input
+- Folder selection
+- Scan and cancellation controls
+- Total logical file size
+- File and folder counts
+- Storage category overview
+- Folder tree
+- Top 50 folders
+- Top 50 files
+- Duplicate detection
+- Graphical storage visualization
+- Export options
+
+---
+
+## 4. Scan Targets
+
+SpaceLens supports different types of storage locations.
+
+Examples:
 
 ```text
 C:\
@@ -86,173 +90,102 @@ C:\Projects
 \\server\share\folder
 ```
 
-Possible scan targets include:
+Supported scan targets include:
 
 - Local folders
-- Full drives
+- Local drives
 - External drives
-- USB drives
-- Project folders
-- User profile folders
-- Temporary folders
-- UNC network paths
-- File server shares
-
----
-
-## Local Drives
-
-Local drives are usually the fastest scan targets.
-
-Examples:
-
-```text
-C:\
-D:\
-E:\
-```
-
-Use local drive scans when you want to analyze:
-
-- System drive usage
-- Data drive usage
-- External storage
 - USB storage
-- Local archive folders
-- Local project folders
+- Network shares
+- UNC network paths
+- File server directories
+
+The application uses the access permissions available
+to the current Windows user.
+
+Only scan locations you are authorized to access.
 
 ---
 
-## UNC Network Paths
+## 5. Starting a Scan
 
-UNC paths can be used for network shares.
+1. Start WALTRONE SpaceLens.
+2. Select a drive or enter a folder or UNC path.
+3. Click Start Scan.
+4. Allow the scan to complete.
+5. Review the results.
+6. Explore folders, files and categories.
+7. Run duplicate detection if needed.
+8. Export results for further analysis or documentation.
 
-Example:
+Large drives, network shares and directories containing
+many files may require additional processing time.
 
-```text
-\\server\share
-```
+Use the cancellation button if you need to stop a scan.
 
-Network scans may take longer depending on:
+### Understanding File Sizes
 
-- Network speed
-- Server response time
-- Number of files
-- Number of folders
-- Permissions
-- Antivirus scanning
-- File locks
-- Path length
-- Share availability
+SpaceLens displays logical file sizes.
 
-For large file server scans, start with a smaller subfolder first if possible.
+Logical file sizes may differ from actual disk allocation
+because of compression, sparse files, filesystem behavior
+and other storage technologies.
 
----
-
-## Start a Scan
-
-After selecting a scan target, start the scan inside the application.
-
-During the scan, SpaceLens collects information such as:
-
-- Total size
-- Number of files
-- Number of folders
-- Largest files
-- Largest folders
-- File type categories
-- Duplicate candidates
-- Access or permission errors
-- Drive usage information
-- Exportable scan data
-
-Large drives, network paths or folders with many small files can take longer to scan.
+Scan results should therefore not be treated as an exact
+measurement of physically recoverable disk space.
 
 ---
 
-## Scan Results
+## 6. Graphical Storage Visualization
 
-After the scan is finished, the results are shown in multiple views.
+![Graphical storage overview](../screenshots/02-sunburst.png)
 
-Depending on the scanned location, you can review:
-
-- Scan summary
-- Folder tree
-- Largest folders
-- Largest files
-- File category overview
-- File category details
-- Duplicate files
-- Drive usage overview
-- Graphical storage overview
-- Export options
-- Error summary
-
----
-
-## Folder Tree
-
-The folder tree helps identify which folders use the most space.
-
-It is useful when you want to find large storage areas without opening many folders manually in Windows Explorer.
+The graphical overview helps visualize storage
+distribution and identify storage-intensive areas.
 
 Typical use cases:
 
-- Finding large project folders
-- Checking user profile growth
-- Identifying archive folders
-- Reviewing backup folders
-- Locating storage-heavy subfolders
-- Preparing cleanup actions
+- Identifying large storage areas
+- Reviewing folder size distribution
+- Understanding storage relationships
+- Preparing cleanup decisions
+- Presenting storage analysis results
+
+Use the graphical overview together with the detailed
+folder and file lists.
 
 ---
 
-## Largest Folders
+## 7. Folder Tree
 
-The largest folders view helps you quickly find the biggest storage areas in the selected scan target.
+![Folder tree](../screenshots/03-folder-tree.png)
 
-This is useful when a drive is nearly full and you need a quick overview of where to start.
+The folder tree provides a structured overview of
+the scanned directory hierarchy.
 
-Typical examples:
+Depending on the selected view, information includes:
 
-```text
-Downloads
-Videos
-Backups
-Archives
-Virtual Machines
-Logs
-Projects
-Temp folders
-```
+- Folder name
+- Logical file size
+- Percentage of storage usage
+- Number of files
+- Number of folders
+- Folder path
 
----
-
-## Largest Files
-
-The largest files view helps identify individual files that use a lot of storage.
-
-This can include:
-
-- ISO files
-- ZIP files
-- Video files
-- Backup files
-- Log files
-- Database exports
-- Virtual disk files
-- Installer packages
-- Old archives
-
-Always check large files before deleting or moving them.
+The folder tree is useful for identifying storage-heavy
+directories without manually opening every folder
+in Windows Explorer.
 
 ---
 
-## File Categories
+## 8. File Category Details
 
-waltrone1 SpaceLens can group files into file type categories.
+![Category details](../screenshots/04-category-details.png)
 
-Possible categories may include:
+SpaceLens groups files into categories to help users
+understand which types of data occupy storage space.
+
+Possible categories include:
 
 - Documents
 - Images
@@ -260,444 +193,477 @@ Possible categories may include:
 - Audio
 - Archives
 - Backups
-- Code
+- Source code
 - Executables
-- Logs
+- Log files
 - Virtual machine files
 - Other files
 
-The category overview helps you understand what type of data uses the most space.
+Select a category to explore its associated files.
 
-This is useful for cleanup planning, storage documentation and migration preparation.
-
----
-
-## Graphical Overview
-
-After a scan, you can use the graphical overview to better understand storage distribution.
-
-The graphical view helps identify large storage areas faster than long file lists.
-
-It is useful for:
-
-- Quick visual review
-- Explaining storage usage
-- Finding obvious storage hotspots
-- Preparing cleanup decisions
-- Creating documentation screenshots
-- Reviewing results with other users or admins
+File categories are intended to support analysis and
+do not determine whether individual files are safe
+to delete.
 
 ---
 
-## Drive Usage Overview
+## 9. Duplicate Detection
 
-SpaceLens can show available drives and their usage visually.
+![Duplicate finder](../screenshots/05-duplicate-finder.png)
 
-This helps you quickly identify whether a drive is:
+Duplicate detection helps identify files that may
+exist multiple times within the scanned location.
 
-- Mostly empty
-- Moderately used
-- Heavily used
-- Nearly full
-- Critical
+Recommended workflow:
 
-The drive usage overview is helpful before starting a deeper scan.
-
----
-
-## Duplicate Detection
-
-waltrone1 SpaceLens can detect possible duplicate files inside the scanned area.
-
-Duplicate detection can help identify files that may exist multiple times.
-
-Important notes:
-
-```text
-Duplicate detection can take longer on large file sets.
-Always review duplicate results carefully.
-Do not remove duplicates without checking them first.
-```
-
-Duplicate detection may use file information such as size and hash comparison.
-
----
-
-## Duplicate Cleanup
-
-SpaceLens can help review duplicate files and may support removing selected duplicates.
+1. Complete a storage scan.
+2. Open the duplicate detection view.
+3. Start duplicate detection.
+4. Review the resulting duplicate groups.
+5. Compare file names, locations and intended usage.
+6. Select only files that are no longer required.
+7. Review any removal confirmation carefully.
 
 Important:
 
-```text
-The tool does not automatically delete duplicates without user action.
-Duplicate cleanup should always be reviewed manually.
-```
+- Duplicate detection may take longer on large file sets.
+- Identical file contents do not mean that a file is
+  unnecessary.
+- Backup copies and application files may intentionally
+  exist in multiple locations.
+- SpaceLens does not automatically decide which files
+  should be deleted.
+- File removal requires deliberate user action.
 
-When duplicates are removed, they should be moved to the Windows Recycle Bin when possible.
+Do not assume that deleted files can always be restored
+through the Windows Recycle Bin.
 
-Storage may only be truly freed after the Windows Recycle Bin has been emptied.
+Network locations and certain storage configurations
+may behave differently.
 
-Recommended duplicate cleanup workflow:
-
-1. Run a scan.
-2. Start duplicate detection.
-3. Review all duplicate groups.
-4. Check file names and paths.
-5. Confirm that the files are really no longer needed.
-6. Remove only selected duplicates.
-7. Check the Windows Recycle Bin.
-8. Empty the Recycle Bin only when you are sure.
+Always maintain appropriate backups.
 
 ---
 
-## Reports and Exports
+## 10. Category Overview
 
-waltrone1 SpaceLens can export scan results for later review or documentation.
+![Category overview](../screenshots/06-category-overview.png)
 
-Available export options may include:
+The category overview provides a visual summary of
+storage usage by file type.
 
-- HTML report
-- CSV export
-- JSON export
+This helps identify which types of files consume
+the largest amount of space.
 
-Reports are useful for:
+Typical use cases:
 
-- Documentation
+- Storage cleanup planning
+- Backup analysis
+- Media storage review
+- File server analysis
+- Migration preparation
+- Storage documentation
+
+---
+
+## 11. Largest Folders and Files
+
+![Largest folders](../screenshots/07-largest-folders.png)
+
+SpaceLens provides dedicated views for:
+
+- Top 50 folders
+- Top 50 files
+
+These views help identify large storage consumers
+quickly.
+
+Common examples include:
+
+- ISO images
+- ZIP archives
+- Video files
+- Virtual machine disks
+- Backup files
+- Database exports
+- Log files
+- Installer packages
+
+Large files are not necessarily unnecessary files.
+
+Always verify their purpose before moving, archiving
+or deleting them.
+
+---
+
+## 12. Reports and Exports
+
+SpaceLens supports the following export formats:
+
+| Format | Purpose |
+| --- | --- |
+| HTML | Human-readable storage analysis reports |
+| CSV | Spreadsheet analysis and comparison |
+| JSON | Structured data processing and automation |
+
+### HTML Reports
+
+HTML reports can be used for:
+
+- Technical documentation
+- Storage reviews
 - Support cases
 - Cleanup planning
-- Storage review
 - Migration preparation
-- Before / after comparison
-- Technical handover
-- Internal audit notes
+- Before and after comparisons
 
----
+### CSV Export
 
-## HTML Report
+CSV files can be processed using applications such as:
 
-The HTML report is useful when scan results should be reviewed later or shared with others.
-
-A report may include:
-
-- Scan summary
-- Scan target
-- Total size
-- File count
-- Folder count
-- Largest folders
-- Largest files
-- File categories
-- Duplicate overview
-- Error summary
-- Storage distribution
-
-Generated reports should be reviewed before sharing, especially when folder names, user names or internal paths are visible.
-
----
-
-## CSV Export
-
-CSV export is useful when you want to process scan data in another tool.
-
-Examples:
-
-- Excel
+- Microsoft Excel
 - LibreOffice Calc
 - Power BI
 - Custom scripts
-- Documentation workflows
 
-CSV files can be useful for filtering, sorting and comparing scan results manually.
+### JSON Export
 
----
+JSON files can be useful for:
 
-## JSON Export
-
-JSON export is useful for structured data processing.
-
-Examples:
-
-- Re-analysis
-- Internal tools
+- Structured data processing
 - Automation workflows
 - Custom dashboards
-- Comparison scripts
-- Technical documentation pipelines
+- Internal IT tools
+- Technical comparisons
+
+### Privacy Notice
+
+Exported reports may contain confidential information,
+including:
+
+- File names
+- Folder names
+- User names
+- Internal directory structures
+- Network paths
+
+Always review exported information before sharing it
+with other people or external services.
 
 ---
 
-## Permission and Access Errors
+## 13. Appearance and Language
 
-Some folders may not be readable because of Windows permissions or system restrictions.
+WALTRONE SpaceLens supports:
 
-Examples:
+- German language
+- English language
+- Light appearance
+- Dark appearance
+- Multiple color themes
 
-- Protected Windows folders
-- Application data folders
-- User profile folders from other users
-- Locked files
-- System files
-- Network paths with missing permissions
-- Long paths
-- Offline network shares
+Appearance settings can be adjusted through the
+application settings.
 
-These errors do not always mean that the full scan failed.
-
-They usually mean that some files or folders could not be read.
+The interface is designed to provide a consistent
+and accessible Windows desktop experience.
 
 ---
 
-## Recommended Cleanup Workflow
+## 14. Software Updates
 
-Before deleting or moving files, use a controlled workflow.
+WALTRONE SpaceLens integrates the
+**WALTRONE Update Standard 1.0**.
 
-Recommended steps:
+For Microsoft Store installations, open:
 
-1. Scan the selected drive or folder.
-2. Review the summary.
-3. Check the largest folders first.
-4. Check the largest files.
+```text
+Help > Software Update
+```
+
+German interface:
+
+```text
+Hilfe > Softwareupdate
+```
+
+The software update dialog provides:
+
+- Automatic update checks at application startup
+- Manual update checks
+- Update availability information
+- Update installation controls
+- Optional automatic Store installation
+- Direct access to the Microsoft Store
+
+### Automatic Update Checks
+
+Automatic update checks are enabled by default.
+
+When a Store update is available, the application
+can inform the user about the available update.
+
+### Automatic Installation
+
+Automatic Store installation is optional.
+
+It is intended for idle, safe application sessions
+where no active work would be interrupted.
+
+The Microsoft Store may require additional
+user confirmation.
+
+Complete ongoing work before installing updates.
+
+### Update Channels
+
+Microsoft Store installations receive updates through
+the Microsoft Store infrastructure.
+
+GitHub release packages should be updated through
+the corresponding official distribution channel.
+
+The Store update mechanism should not be assumed
+to update classic Windows installations.
+
+WinGet support is planned.
+
+---
+
+## 15. Recommended Cleanup Workflow
+
+For safe and controlled storage cleanup:
+
+1. Scan the selected drive or directory.
+2. Review the storage summary.
+3. Identify the largest folders.
+4. Identify the largest files.
 5. Review file categories.
-6. Run duplicate detection if needed.
-7. Export an HTML report.
-8. Decide what should be archived, moved or deleted.
-9. Make a backup if needed.
-10. Perform cleanup manually and carefully.
-11. Empty the Recycle Bin only when you are sure.
-12. Run another scan to verify the result.
+6. Run duplicate detection if required.
+7. Export an analysis report if needed.
+8. Verify which files are no longer required.
+9. Create appropriate backups.
+10. Perform cleanup carefully.
+11. Verify that important files remain available.
+12. Run another scan to compare the results.
+
+SpaceLens supports storage analysis and informed
+cleanup decisions.
+
+It does not replace professional backup, retention
+or storage management procedures.
 
 ---
 
-## Safety Notes
-
-waltrone1 SpaceLens is primarily an analysis and review tool.
-
-It should be used carefully, especially on productive systems.
-
-Important safety notes:
-
-- Always review scan results before cleanup.
-- Do not delete files only because they are large.
-- Do not delete duplicates without checking their paths.
-- Be careful with user profile folders.
-- Be careful with server shares.
-- Be careful with backup folders.
-- Be careful with application folders.
-- Keep backups before larger cleanup actions.
-- Use the tool only on systems and paths you are authorized to scan.
-- Exported reports may contain sensitive path or system information.
-
----
-
-## What SpaceLens Does Not Do Automatically
-
-SpaceLens does not automatically decide which files are safe to delete.
-
-It does not automatically clean up your system without user review.
-
-It does not replace a professional backup, retention or storage management concept.
-
-Cleanup decisions remain the responsibility of the user.
-
----
-
-## Typical Use Cases
-
-waltrone1 SpaceLens can be useful for:
-
-- Finding out why a drive is full
-- Checking large local folders
-- Reviewing project directories
-- Analyzing user profile storage
-- Finding large ISO, ZIP, video or backup files
-- Preparing storage cleanup
-- Reviewing file server folders
-- Checking archive folders
-- Finding duplicate files
-- Preparing migrations
-- Documenting storage usage
-- Supporting admin and helpdesk workflows
-- Creating before / after cleanup reports
-
----
-
-## Screenshots
-
-Screenshots are available in the repository under:
-
-```text
-screenshots/
-```
-
-The main README also includes a visual overview of the application.
-
----
-
-## Build / Source Notes
-
-The source files are available in the repository for transparency and review.
-
-If the repository contains a standard source structure, the main source files may be located in:
-
-```text
-src/
-```
-
-If the project is started from source, use:
-
-```text
-python run.py
-```
-
-Generated build output such as `.exe`, `.zip`, `build/`, `dist/` or release folders should not be committed directly to the repository.
-
-Final release packages should be published through GitHub Releases.
-
----
-
-## Troubleshooting
+## 16. Troubleshooting
 
 ### The scan takes a long time
 
-Large drives, many small files or network paths can slow down the scan.
+Possible reasons:
 
-Try the following:
+- Large storage volumes
+- High file counts
+- Slow network connections
+- Server response times
+- Antivirus scanning
+- Storage performance
 
-- Scan a smaller folder first.
-- Avoid scanning an entire server share at once.
-- Check network speed.
-- Check whether antivirus scanning slows down access.
-- Close other heavy applications.
-- Run the tool locally if possible.
+Recommended actions:
 
----
+- Scan smaller directories first.
+- Avoid scanning entire file servers at once.
+- Check network and storage performance.
+- Avoid unnecessary scans during peak usage.
+- Allow sufficient time for duplicate detection.
 
-### Some folders show errors
+Do not disable security software simply to improve
+scan performance.
 
-This is usually caused by missing permissions, locked files or protected system folders.
+### Some folders cannot be accessed
 
-Try the following:
+Possible reasons:
 
-- Run the tool with appropriate permissions.
-- Check folder access rights.
-- Scan a smaller subfolder.
-- Avoid protected Windows system folders if not needed.
-- Check whether files are locked by another process.
+- Missing permissions
+- Protected system folders
+- Locked files
+- Unavailable network shares
+- Filesystem restrictions
 
----
+Access errors do not necessarily mean that the entire
+scan has failed.
 
-### UNC scan is slow
+Check the affected paths and permissions.
 
-UNC scans can be slower than local scans.
+Use the least privileges necessary for the task.
+Do not run the application as Administrator unless
+there is a specific authorized reason.
+
+### Network scans are slow
 
 Try the following:
 
 - Scan smaller subfolders.
-- Check network connection.
-- Check server performance.
-- Use a wired connection if possible.
-- Avoid scanning during peak usage times.
-- Check permissions before scanning.
-
----
+- Check network connectivity.
+- Check file server performance.
+- Verify access permissions.
+- Avoid peak usage periods.
 
 ### The application does not start
 
 Try the following:
 
-- Extract the ZIP file completely.
-- Start the EXE from a local folder.
-- Check whether Windows SmartScreen blocks the file.
-- Check whether antivirus software quarantined the file.
-- Test the tool in a separate folder.
-- Run as Administrator if required.
+- Verify that the application was obtained from an
+  official distribution channel.
+- Check whether the installed version is current.
+- Restart the application.
+- Restart Windows if necessary.
+- Check Windows security notifications.
+- Review antivirus or endpoint protection events.
 
-If running from source, install requirements:
+Do not bypass security warnings without investigating
+their cause.
 
-```text
-pip install -r requirements.txt
-```
-
-Then start:
-
-```text
-python run.py
-```
-
----
+Report unexpected security detections to WALTRONE.
 
 ### The HTML report does not open
 
 Try the following:
 
 - Check whether the report file was created.
-- Open the HTML file manually in a browser.
-- Check browser security settings for local files.
-- Export the report again.
-- Move the report to a local folder and open it from there.
+- Verify that the destination folder is accessible.
+- Open the report manually in a browser.
+- Export the report again if necessary.
+
+### Duplicate cleanup did not free the expected space
+
+Logical file sizes may differ from actual disk allocation.
+
+If files were moved to the Windows Recycle Bin,
+storage may not be fully released until the Recycle
+Bin is emptied.
+
+Always review its contents before permanently
+deleting files.
+
+### No software updates are available
+
+If the software update dialog reports that no Store
+updates are available, the installed version may
+already be current.
+
+Update availability can differ during staged
+distribution and certification processes.
+
+For Microsoft Store installations, you can also
+check directly through the Microsoft Store.
 
 ---
 
-### Duplicate cleanup did not free storage immediately
+## 17. Security and Responsible Use
 
-If files were moved to the Windows Recycle Bin, storage may not be fully released until the Recycle Bin is emptied.
+WALTRONE SpaceLens is designed to support responsible
+storage analysis.
 
-Check the Recycle Bin before permanently deleting files.
+Important recommendations:
 
----
+- Download software only from official sources.
+- Keep the application up to date.
+- Use appropriate access permissions.
+- Review scan results before making cleanup decisions.
+- Maintain appropriate backups.
+- Protect exported reports and confidential information.
+- Do not disable antivirus or endpoint protection.
+- Use test environments where appropriate.
+- Report unexpected behavior and security concerns.
 
-### Duplicate results look unexpected
-
-Duplicate detection can find files that are technically identical but still stored in different locations for a reason.
-
-Examples:
-
-- Backup copies
-- Template files
-- Project copies
-- Export copies
-- Shared media files
-- Application files
-
-Always check file paths and context before removing duplicates.
+No software can guarantee complete protection against
+vulnerabilities, unexpected behavior or incorrect results.
 
 ---
 
-## Security and Transparency
+## 18. What SpaceLens Does Not Do
 
-The tool is provided as a Windows utility and may be distributed as an EXE inside a ZIP file.
+WALTRONE SpaceLens does not:
 
-Some antivirus tools may occasionally flag small or packaged EXE tools as false positives.
+- Automatically determine which files are safe to delete.
+- Automatically clean up storage without user action.
+- Replace professional backup solutions.
+- Replace storage retention policies.
+- Guarantee complete access to every file or directory.
+- Guarantee that logical file sizes correspond exactly
+  to physically occupied storage.
 
-Recommended checks:
-
-- Download only from the official release source.
-- Verify the GitHub repository.
-- Check release notes.
-- Check the ZIP file before use if required.
-- Test in a virtual machine or test environment if needed.
-- Use VirusTotal or similar services if a public hash/link is provided.
-
----
-
-## Project Information
-
-```text
-Project: waltrone1 SpaceLens
-Brand: WALTRONE
-GitHub / Handle: waltrone1
-Repository: waltrone1-spacelens
-Type: Windows storage analysis tool
-Status: Public community release
-```
+Users remain responsible for their cleanup decisions.
 
 ---
 
-## Disclaimer
+## 19. Typical Use Cases
 
-This tool is provided as-is, without warranty of any kind.
+WALTRONE SpaceLens can assist with:
 
-Use it at your own risk.
+- Identifying why a drive is nearly full
+- Finding large files and directories
+- Reviewing user profile storage
+- Analyzing external drives
+- Reviewing file server storage
+- Finding duplicate files
+- Preparing storage migrations
+- Documenting storage usage
+- Supporting IT administration and helpdesk workflows
+- Creating before and after cleanup reports
 
-The author is not responsible for data loss, deleted files, cleanup decisions, incorrect scan results, system issues, permission issues, production issues or damages caused by the use of this software.
+---
+
+## 20. Support and Project Information
+
+| Property | Information |
+| --- | --- |
+| Product | WALTRONE SpaceLens |
+| Version | 1.1.7.0 |
+| Publisher | WALTRONE |
+| Platform | Microsoft Windows |
+| Collection | WALTRONE Community Tools |
+| License | WALTRONE Community License |
+| Distribution | Microsoft Store and GitHub Releases |
+| WinGet | Planned |
+
+Official resources:
+
+- [WALTRONE Website](https://waltrone.de/)
+- [GitHub Repository](https://github.com/waltrone1/waltrone1-spacelens)
+- [GitHub Releases](https://github.com/waltrone1/waltrone1-spacelens/releases)
+- [Issue Reporting](https://github.com/waltrone1/waltrone1-spacelens/issues)
+- [README](../README.md)
+- [Changelog](../CHANGELOG.md)
+- [License](../LICENSE)
+
+This repository is maintained for software distribution,
+documentation, screenshots and release information.
+
+New application source code and internal build files
+are not intended for public distribution.
+
+---
+
+## 21. License and Disclaimer
+
+WALTRONE SpaceLens is provided free of charge under
+the terms of the WALTRONE Community License.
+
+The software is provided as-is, subject to the
+applicable license terms and statutory rights.
+
+Always verify analysis results and maintain appropriate
+backups before making cleanup decisions.
+
+For further information, see the [LICENSE](../LICENSE).
+
+---
+
+**WALTRONE**
+
+*Software. With character.*
+
+*Software. Mit Charakter.*
+
+**Powerful. Simple. Secure. Independent. Connected.**
