@@ -1,33 +1,63 @@
-# Python cache files
+# ============================================================
+# WALTRONE SpaceLens
+# Public distribution repository
+# ============================================================
+
+# Application source code and internal development files
+/waltrone1_spacelens/
+/src/
+/source/
+/py2exe/
+/scripts/
+/tests/
+/run.py
+/requirements.txt
+/version_info.txt
+*.py
+*.pyw
+*.spec
+
+# Python cache and virtual environments
 __pycache__/
 *.py[cod]
-*$py.class
-
-# Python virtual environments
 .venv/
 venv/
 env/
 ENV/
 
-# Python packaging
-*.egg-info/
-.eggs/
+# Build and packaging output
 build/
 dist/
-pip-wheel-metadata/
+release/
+releases/
+installer/
+installers/
+*.egg-info/
+.eggs/
 
-# PyInstaller / py2exe build output
-py2exe/build/
-py2exe/dist/
-py2exe/__pycache__/
-*.spec.bak
-
-# Executable and release files
+# Release packages (publish via GitHub Releases)
 *.exe
 *.msi
+*.msix
+*.msixbundle
+*.appx
+*.appxbundle
 *.zip
 *.7z
 *.rar
+
+# Certificates, signing keys and secrets
+*.pfx
+*.p12
+*.pem
+*.key
+*.snk
+.env
+.env.*
+*.secrets
+secrets/
+credentials/
+config.local.json
 
 # Logs and temporary files
 *.log
@@ -35,6 +65,11 @@ py2exe/__pycache__/
 *.temp
 *.bak
 *.old
+
+# Generated reports and exports
+exports/
+reports/
+*.csv
 
 # Windows system files
 Thumbs.db
@@ -44,44 +79,29 @@ Desktop.ini
 # macOS system files
 .DS_Store
 
-# IDE / editor files
+# IDE and editor files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.user
 
 # Test and coverage files
 .coverage
 htmlcov/
 .pytest_cache/
 
-# Local configuration files
-.env
-.env.local
-config.local.json
-
-# Generated reports / exports
-exports/
-reports/
-*.csv
-*.json
-*.html
-
-# Keep repository folders
+# Public documentation and screenshots
+!docs/
+!docs/**
 !screenshots/
 !screenshots/*.png
 !screenshots/*.jpg
 !screenshots/*.jpeg
 !screenshots/*.webp
 
-!docs/
-!docs/*.md
-
-# Keep important project files
-!requirements.txt
-!run.py
-!version_info.txt
-!waltrone1-SpaceLens.ico
-!LICENSE
+# Public repository files
 !README.md
 !CHANGELOG.md
+!LICENSE
+!.gitignore
