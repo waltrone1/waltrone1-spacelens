@@ -2,54 +2,176 @@ WALTRONE Community License
 
 Copyright (c) 2026 WALTRONE
 
-Project: waltrone1 SpaceLens
+Project: WALTRONE SpaceLens
 Repository: waltrone1-spacelens
 GitHub / Handle: waltrone1
 Brand: WALTRONE
+Website: https://waltrone.de/
 
-This software is provided as part of the WALTRONE Community Tools collection.
+This software is provided as part of the WALTRONE
+Community Tools collection.
 
-You may use this software free of charge for personal, educational, testing, learning and internal administrative purposes.
+1. Permitted Use
 
-Permission is granted to view, download, run and modify the source code for private or internal use, subject to the restrictions below.
+You may use this software free of charge for personal,
+educational, professional, testing, learning and
+internal administrative purposes.
+
+This includes internal use within companies,
+organizations, educational institutions and
+public institutions.
 
 You are allowed to:
 
-- Use the software for free
-- Download and run the software
-- View the source code
-- Modify the software for personal or internal use
-- Use the software in your own private or internal administrative workflows
-- Share the official project link with others
-- Support the project voluntarily through official WALTRONE pages
+- Use the software free of charge
+- Download, install and run the software
+- Use the software in private environments
+- Use the software in professional environments
+- Use the software for internal IT administration
+- Deploy the software within your own organization
+- Create backups for your own permitted use
+- Share official download and project links
+- Support the project voluntarily through official
+  WALTRONE pages
 
-You are not allowed to do any of the following without written permission from WALTRONE:
+2. Restrictions
 
-- Sell this software
-- Resell this software
+Without prior written permission from WALTRONE,
+you are not allowed to:
+
+- Sell or resell this software
 - Rebrand this software as your own product
 - Publish modified versions under another name
-- Remove WALTRONE branding or author information
-- Claim ownership of the original project
+- Remove WALTRONE branding or copyright information
+- Claim ownership of the original software
 - Commercially redistribute this software
 - Include this software in a paid product
 - Include this software in a paid service
-- Use this software as part of a commercial software bundle
-- Offer this software as a hosted or managed commercial service
-- Create a competing commercial product based mainly on this source code
+- Include this software in a commercial software bundle
+- Offer this software as a hosted or managed
+  commercial service
+- Create competing products based primarily on
+  WALTRONE proprietary source code
 
-The source code is made available for transparency, learning, review and community access.
+These restrictions do not prohibit the permitted
+internal professional or commercial use described
+in Section 1.
 
-This project is source-available, but it is not released under an open-source license such as MIT, Apache, BSD or GPL.
+3. Source Code and Intellectual Property
 
-All rights not explicitly granted in this license remain reserved by WALTRONE.
+Current versions of WALTRONE SpaceLens are distributed
+as proprietary software under the WALTRONE
+Community License.
 
-Disclaimer:
+This license does not grant general access to the
+application source code or internal build files.
 
-This software is provided as-is, without warranty of any kind.
+The public GitHub repository is primarily maintained
+for software distribution, product documentation,
+screenshots and release information.
 
-Use it at your own risk.
+Previously published source code remains subject to
+the license terms applicable to its original release.
 
-The author is not responsible for data loss, system issues, incorrect scan results, cleanup decisions, deleted files or damages caused by the use of this software.
+Nothing in this license is intended to revoke rights
+previously granted under those terms.
 
-By using, copying, modifying or distributing this software, you agree to the terms of this license.
+WALTRONE SpaceLens is not distributed under an
+open-source license such as MIT, Apache, BSD or GPL.
+
+All rights not explicitly granted remain reserved
+by WALTRONE, subject to applicable law.
+
+4. Official Distribution
+
+Official distribution channels may include:
+
+- WALTRONE website
+- Microsoft Store
+- GitHub Releases
+- WinGet
+- Authorized download platforms
+
+Users are encouraged to obtain the software from
+official or authorized distribution channels.
+
+Availability and version numbers may differ between
+distribution channels.
+
+5. Third-Party Components
+
+The software may contain third-party libraries
+and components.
+
+Such components remain subject to their respective
+licenses and copyright notices.
+
+Nothing in the WALTRONE Community License restricts
+rights granted under applicable third-party licenses.
+
+6. Security and Responsible Use
+
+The software must only be used in environments
+where the user has appropriate authorization.
+
+Users are responsible for reviewing storage analysis
+results, duplicate detection results and cleanup
+decisions.
+
+Exported reports may contain confidential file names,
+directory structures and network paths.
+
+Users should maintain appropriate backups before
+deleting, moving or otherwise modifying files.
+
+No software can guarantee complete protection
+against vulnerabilities, unexpected behavior
+or incorrect results.
+
+7. Disclaimer and Liability
+
+The software is provided "as is" without voluntary
+guarantees regarding availability, accuracy,
+reliability, security or fitness for a particular purpose.
+
+Users should independently verify analysis results
+before making decisions based on the software.
+
+Any exclusion or limitation of warranty or liability
+applies only to the extent permitted by applicable law.
+
+Nothing in this license excludes or limits liability
+for intentional misconduct, gross negligence,
+injury to life, body or health, or any other liability
+that cannot lawfully be excluded or limited.
+
+Mandatory statutory rights remain unaffected.
+
+8. Support and Maintenance
+
+The software is provided free of charge.
+
+Unless required by applicable law or separately agreed,
+WALTRONE does not guarantee ongoing development,
+technical support, future updates or continued
+availability of individual distribution channels.
+
+Voluntary support does not create an entitlement
+to additional functionality or services.
+
+9. Contact
+
+For licensing questions, redistribution permissions,
+commercial partnerships or other inquiries,
+please contact WALTRONE through the official website:
+
+https://waltrone.de/
+
+------------------------------------------------------------
+
+WALTRONE
+
+Software. Mit Charakter.
+Software. With character.
+
+Powerful. Simple. Secure. Independent. Connected.
