@@ -1,8 +1,90 @@
 # Changelog
 
-All notable changes to **waltrone1 SpaceLens** will be documented in this file.
+All notable changes to **WALTRONE SpaceLens** are documented in this file.
 
-This project is part of the **WALTRONE Community Tools** collection.
+This application is part of the **WALTRONE Community Tools** collection.
+
+**Powerful · Simple · Secure · Independent · Connected**
+
+---
+
+## [1.1.7.0] - 2026-12-06
+
+### Added
+
+- Integration of the WALTRONE Update Standard 1.0
+- Dedicated software update dialog
+- Automatic update checks at application startup
+- Manual Microsoft Store update checks
+- Optional automatic Store update installation for idle, safe sessions
+- Direct access to the Microsoft Store
+- Clear update availability and installation status
+
+### Current Application Features
+
+- Modern WALTRONE desktop interface
+- German and English language support
+- Light and dark appearance
+- Multiple customizable color themes
+- Local drive, folder and UNC network path analysis
+- Interactive graphical storage visualization
+- Detailed folder tree analysis
+- Top 50 folders and top 50 files
+- File category overview and detailed category analysis
+- Duplicate file detection
+- CSV and JSON export
+- HTML report generation
+- Access and permission error reporting
+
+### Documentation
+
+- Updated bilingual README in English and German
+- Seven new application screenshots
+- Updated WALTRONE Community License
+- Updated repository configuration
+- Improved product and safety documentation
+- Consistent WALTRONE branding
+- Transition to a dedicated distribution and documentation repository
+
+### Distribution
+
+- Microsoft Store version 1.1.7.0
+- GitHub distribution update
+- Preparation for WinGet distribution
+- New application source code and internal build files are no longer intended for public distribution
+
+### Validation
+
+Successfully verified on 2026-12-06:
+
+- Microsoft Store update from 1.1.6.0 to 1.1.7.0
+- Successful application startup after updating
+- Correct installed package version
+- Microsoft Store package signature
+- Windows package status: OK
+- Integrated software update dialog
+- Automatic update check enabled by default
+- Optional automatic installation setting
+- Correct status display when no Store updates are available
+- Update installation button disabled when no update is available
+
+### Pending Validation
+
+- Automatic detection of a future available update
+- In-application installation of a subsequent Store update
+- Automatic installation under safe idle conditions
+- Settings persistence across updates
+- Classic Windows installer validation
+- WinGet installation, update and uninstallation validation
+
+### Safety Notes
+
+- Storage analysis does not automatically delete, move or modify files.
+- Cleanup and duplicate removal require deliberate user action.
+- Logical file sizes may differ from actual disk allocation.
+- Protected folders may result in incomplete scan results.
+- Exported reports may contain confidential information.
+- Microsoft Store updates may require user confirmation.
 
 ---
 
@@ -10,7 +92,7 @@ This project is part of the **WALTRONE Community Tools** collection.
 
 ### Added
 
-- Initial public release of waltrone1 SpaceLens
+- Initial public release of WALTRONE SpaceLens
 - Windows storage analysis for folders and drives
 - Support for local paths and UNC network paths
 - Quick drive selection buttons
@@ -28,21 +110,48 @@ This project is part of the **WALTRONE Community Tools** collection.
 - Error summary for permission and access issues
 - Modern Windows desktop interface
 - Application icon
-- PyInstaller / py2exe build files for creating a Windows executable
-- GitHub repository structure with README, LICENSE, CHANGELOG, screenshots and documentation folders
+- PyInstaller / py2exe build files
+- Initial GitHub repository structure
+- README, LICENSE, CHANGELOG, screenshots and documentation
 
 ### Notes
 
-- waltrone1 SpaceLens is an analysis tool.
+- WALTRONE SpaceLens is a storage analysis tool.
 - The application does not automatically delete, move or modify files.
 - Large drives, protected folders or network paths may take longer to scan.
-- Some folders may show access errors if Windows permissions prevent reading them.
+- Windows permissions may prevent access to certain folders.
 
 ---
 
 ## Versioning
 
-This project uses a simple version format:
+WALTRONE SpaceLens uses the following version format:
 
 ```text
 MAJOR.MINOR.PATCH.BUILD
+```
+
+Version numbers may differ between distribution channels during staged releases and certification processes.
+
+---
+
+## Official Distribution Channels
+
+- [Microsoft Store](https://apps.microsoft.com/detail/9nl0wmhp70xg)
+- [GitHub Releases](https://github.com/waltrone1/waltrone1-spacelens/releases)
+- [heise Download](https://www.heise.de/download/product/waltrone1-spacelens)
+- [Official WALTRONE Website](https://waltrone.de/)
+
+---
+
+## License
+
+WALTRONE SpaceLens is provided under the terms of the [WALTRONE Community License](LICENSE).
+
+---
+
+**WALTRONE**
+
+*Software. Mit Charakter.*
+
+**Powerful. Simple. Secure. Independent. Connected.**
