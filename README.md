@@ -1,256 +1,171 @@
 # WALTRONE SpaceLens
 
-<p>
-  <a href="https://apps.microsoft.com/detail/9nl0wmhp70xg" style="text-decoration: none; border-bottom: none;"><img alt="Microsoft Store Download" src="https://img.shields.io/badge/Microsoft%20Store-Download-blue?logo=microsoft" style="vertical-align: middle; border: 0;"></a>
-  <a title="waltrone1-SpaceLens, Download bei heise" href="https://www.heise.de/download/product/waltrone1-spacelens" style="text-decoration: none; border-bottom: none;"><img alt="heise Download" title="waltrone1-SpaceLens, Download bei heise" src="https://img.shields.io/badge/heise-Download-blue" style="vertical-align: middle; border: 0;"></a>
-  <a href="https://github.com/waltrone1/waltrone1-spacelens/releases/latest" style="text-decoration: none; border-bottom: none;"><img alt="GitHub Release" src="https://img.shields.io/github/v/release/waltrone1/waltrone1-spacelens?label=GitHub%20Release" style="vertical-align: middle; border: 0;"></a>
-</p> 
+**Software. With character. | Software. Mit Charakter.**
 
-**waltrone1 SpaceLens** is a free Windows storage analysis and reporting tool by **WALTRONE**.
+**Powerful · Simple · Secure · Independent · Connected**
 
-It helps you analyze folders, drives and UNC paths, showing where storage space is used and which folders, files and categories take up the most space.
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Download-blue?logo=microsoft)](https://apps.microsoft.com/detail/9nl0wmhp70xg)
+[![GitHub Release](https://img.shields.io/github/v/release/waltrone1/waltrone1-spacelens?label=GitHub%20Release&logo=github)](https://github.com/waltrone1/waltrone1-spacelens/releases/latest)
+[![heise Download](https://img.shields.io/badge/heise-Download-blue)](https://www.heise.de/download/product/waltrone1-spacelens)
+[![WALTRONE](https://img.shields.io/badge/WALTRONE-Website-202020)](https://waltrone.de/)
 
-The tool is designed for Windows users, admins and technicians who want a clear overview of storage usage without manually checking many folders, properties windows or file locations.
+**Microsoft Store version: 1.1.7.0**
 
 ---
 
 ## Screenshots
 
-The screenshots show the main dashboard, folder tree analysis, graphical storage overview and generated HTML report.
+### Main overview · Hauptübersicht
 
-### Main Dashboard
+![WALTRONE SpaceLens – Main overview](screenshots/01-overview.png)
 
-![Main Dashboard](screenshots/spacelens-main-dashboard.png)
+### Storage visualization · Speichervisualisierung
 
-### Folder Tree
+| Sunburst · Kreisdiagramm | Folder tree · Ordnerbaum |
+| :---: | :---: |
+| ![Sunburst](screenshots/02-sunburst.png) | ![Folder tree](screenshots/03-folder-tree.png) |
 
-![Folder Tree](screenshots/spacelens-folder-tree.png)
+### Detailed analysis · Detailanalyse
 
-### Graph View
+| Category details · Kategoriedetails | Duplicate finder · Duplikatsuche |
+| :---: | :---: |
+| ![Category details](screenshots/04-category-details.png) | ![Duplicate finder](screenshots/05-duplicate-finder.png) |
 
-![Graph View](screenshots/spacelens-graph-view.png)
-
-### HTML Report
-
-![HTML Report](screenshots/spacelens-html-report.png)
+| Category overview · Kategorieübersicht | Largest folders · Größte Ordner |
+| :---: | :---: |
+| ![Category overview](screenshots/06-category-overview.png) | ![Largest folders](screenshots/07-largest-folders.png) |
 
 ---
 
-## Features
+## 🇬🇧 About
 
-- Windows storage analysis for folders and drives
-- Support for local paths and UNC network paths
-- Quick drive selection buttons
-- Total size, file count and folder count overview
-- Folder tree with size, percentage, file count, folder count and path
-- Top folders overview
-- Top files overview
-- File category overview
-- Category detail view
+WALTRONE SpaceLens is a free Windows storage analysis and reporting tool for users, administrators and IT technicians. It helps you understand where storage space is used, identify large files and folders, explore file categories and find duplicate files.
+
+### Features
+
+- Analysis of local drives, folders and UNC network paths
+- Quick drive selection and clear storage overview
+- Folder tree with file sizes, percentages and file and folder counts
+- Top 50 folders and top 50 files
+- File category overview and detailed category analysis
+- Interactive graphical storage visualization
 - Duplicate file detection
-- CSV export
-- JSON export
-- HTML report generation
-- Graphical overview with folder usage visualization
-- Treemap-style overview of large folders
-- Error summary for permission or access issues
-- Modern Windows-focused desktop interface
-- py2exe / PyInstaller build files for creating a Windows executable
+- CSV and JSON export, plus HTML reports
+- Access and permission error summary
+- Modern, customizable desktop interface
+- Light and dark appearance and multiple color themes
+- German and English language support
+- Local storage analysis
+- Integrated software update dialog for Microsoft Store installations
+
+### Security and quality
+
+- Scans analyze files without automatically deleting, moving or modifying them.
+- Duplicate removal and other cleanup decisions require deliberate user action.
+- Logical file sizes may differ from actual disk allocation.
+- Protected folders and inaccessible paths may result in incomplete scan results.
+- Exported reports may contain confidential file names and paths.
+- Store updates can be checked automatically at startup or manually in the software update dialog.
+- Optional automatic Store installation is intended for idle, safe sessions only; the Store may require confirmation.
+
+Always review scan results before deleting or moving files. Use the application only in authorized environments. No software can guarantee the absence of vulnerabilities or incorrect results.
+
+### Download and installation
+
+- [Microsoft Store](https://apps.microsoft.com/detail/9nl0wmhp70xg)
+- [Latest GitHub Release](https://github.com/waltrone1/waltrone1-spacelens/releases/latest)
+- [heise Download](https://www.heise.de/download/product/waltrone1-spacelens)
+
+Microsoft Store installations support native Store updates. Classic Windows distribution and WinGet support are planned; WinGet availability will be announced after package approval. Download channels may offer different versions during rollout.
+
+### Getting started
+
+1. Install or download SpaceLens from an official distribution channel.
+2. Select a drive, folder or UNC path and start the scan.
+3. Explore the folder tree, largest files and folders, categories or graphical overview.
+4. Review potential duplicates carefully and export results if needed.
 
 ---
 
-## Use Cases
+## 🇩🇪 Über die Anwendung
 
-This tool can be useful for:
+WALTRONE SpaceLens ist ein kostenloses Windows-Werkzeug zur Speicherplatzanalyse und Berichterstellung für Anwender, Administratoren und IT-Techniker. Es zeigt, wo Speicherplatz belegt wird, welche Dateien und Ordner besonders groß sind und wie sich der Speicher auf Dateikategorien verteilt. Auch doppelte Dateien lassen sich gezielt finden.
 
-- Finding large folders on a drive
-- Finding large files before cleanup
-- Analyzing external drives
-- Checking storage usage on network paths
-- Reviewing old Windows folders
-- Identifying space used by games, videos, backups or virtual machine images
-- Creating storage reports for documentation
-- Preparing cleanup or migration decisions
-- Supporting admin and IT troubleshooting workflows
-- Getting a fast visual overview of storage usage
+### Funktionen
 
----
+- Analyse lokaler Laufwerke, Ordner und UNC-Netzwerkpfade
+- Schnelle Laufwerksauswahl und übersichtliche Speicheranalyse
+- Ordnerbaum mit Dateigrößen, Anteilen sowie Datei- und Ordneranzahl
+- Top 50 Ordner und Top 50 Dateien
+- Kategorieübersicht und detaillierte Kategorieanalyse
+- Interaktive grafische Speichervisualisierung
+- Erkennung doppelter Dateien
+- CSV- und JSON-Export sowie HTML-Berichte
+- Übersicht über Zugriffs- und Berechtigungsfehler
+- Moderne, anpassbare Desktop-Oberfläche
+- Helles und dunkles Design sowie verschiedene Farbschemata
+- Deutsche und englische Benutzeroberfläche
+- Lokale Speicherplatzanalyse
+- Integrierter Softwareupdate-Dialog für Microsoft-Store-Installationen
 
-## Project Status
+### Sicherheit und Qualität
 
-This project is currently available as a public release.
+- Bei der Analyse werden Dateien nicht automatisch gelöscht, verschoben oder verändert.
+- Das Entfernen von Duplikaten und andere Bereinigungsentscheidungen erfordern eine bewusste Benutzeraktion.
+- Logische Dateigrößen können vom tatsächlich belegten Speicherplatz abweichen.
+- Geschützte Ordner und nicht zugängliche Pfade können zu unvollständigen Scanergebnissen führen.
+- Exportierte Berichte können vertrauliche Dateinamen und Pfade enthalten.
+- Store-Updates können automatisch beim Start oder manuell im Softwareupdate-Dialog geprüft werden.
+- Die optionale automatische Store-Installation ist nur für unbenutzte, sichere Sitzungen vorgesehen; der Store kann eine Bestätigung verlangen.
 
-The repository provides source files, documentation, screenshots and build-related files for transparency and community access.
+Prüfe die Ergebnisse sorgfältig, bevor du Dateien löschst oder verschiebst. Verwende die Anwendung nur in autorisierten Umgebungen. Keine Software kann die vollständige Freiheit von Sicherheitslücken oder fehlerhaften Ergebnissen garantieren.
 
-Current version:
+### Download und Installation
 
-```text
-1.0.0.0
-```
+- [Microsoft Store](https://apps.microsoft.com/detail/9nl0wmhp70xg)
+- [Aktuelle GitHub-Version](https://github.com/waltrone1/waltrone1-spacelens/releases/latest)
+- [heise Download](https://www.heise.de/download/product/waltrone1-spacelens)
 
----
+Microsoft-Store-Installationen unterstützen native Store-Updates. Die klassische Windows-Distribution und WinGet-Unterstützung sind geplant; die WinGet-Verfügbarkeit wird nach Paketfreigabe bekannt gegeben. Während einer Veröffentlichung können sich die Versionen je nach Downloadkanal unterscheiden.
 
-## Download
+### Erste Schritte
 
-<p>
-  <a href="https://apps.microsoft.com/detail/9nl0wmhp70xg?mode=direct" title="Microsoft Store" style="text-decoration: none; border-bottom: none;"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Microsoft Store" height="52" style="vertical-align: middle; border: 0;"></a>
-  <a title="waltrone1-SpaceLens, Download bei heise" href="https://www.heise.de/download/product/waltrone1-spacelens" style="text-decoration: none; border-bottom: none;"><img alt="waltrone1-SpaceLens, Download bei heise" title="waltrone1-SpaceLens, Download bei heise" src="https://www.heise.de/software/icons/download_logo2.png" height="52" style="vertical-align: middle; border: 0;"></a>
-  <a href="https://github.com/waltrone1/waltrone1-spacelens/releases/latest" title="GitHub waltrone1-SpaceLens" style="text-decoration: none; border-bottom: none;"><img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub waltrone1-SpaceLens" height="52" style="vertical-align: middle; border: 0;"></a>
-</p>
-
-
-You can download **waltrone1 SpaceLens** from GitHub Releases, from the Microsoft Store or from heise Download.
-
-A Gumroad download page may also be available for users who prefer a simple download option or want to support the project voluntarily.
-
----
-
-## Repository Structure
-
-```text
-waltrone1-spacelens/
-│
-├── README.md
-├── CHANGELOG.md
-├── LICENSE
-├── .gitignore
-│
-├── docs/
-│   └── usage documentation
-│
-├── screenshots/
-│   ├── spacelens-main-dashboard.png
-│   ├── spacelens-folder-tree.png
-│   ├── spacelens-graph-view.png
-│   └── spacelens-html-report.png
-│
-├── py2exe/
-│   └── build files for creating a Windows executable
-│
-├── waltrone1_spacelens/
-│   └── application source files
-│
-├── requirements.txt
-├── run.py
-├── version_info.txt
-└── waltrone1-SpaceLens.ico
-```
-
-The `waltrone1_spacelens/` folder contains the application source files.
-
-The `py2exe/` folder contains build-related files for creating a Windows executable.
-
-The `screenshots/` folder contains the images used in this README.
-
-Generated files such as `.exe`, `.zip`, `build/`, `dist/` or release folders should not be committed directly to the repository.
+1. SpaceLens über einen offiziellen Downloadkanal installieren oder herunterladen.
+2. Ein Laufwerk, einen Ordner oder UNC-Pfad auswählen und den Scan starten.
+3. Ordnerbaum, größte Dateien und Ordner, Kategorien oder grafische Übersicht untersuchen.
+4. Mögliche Duplikate sorgfältig prüfen und Ergebnisse bei Bedarf exportieren.
 
 ---
 
-## Basic Usage
+## Repository & Distribution · Repository und Distribution
 
-1. Download the latest release.
-2. Extract the ZIP file.
-3. Start the application.
-4. Select a drive, folder or UNC path.
-5. Start the scan.
-6. Review the folder tree, top folders, top files and categories.
-7. Open the graphical overview if needed.
-8. Export the results as CSV, JSON or HTML report.
+This public repository is maintained for software distribution, product documentation, screenshots and release history. New application source code and internal build files are not intended for publication here. Previously published source files may remain accessible in the repository history.
+
+Dieses öffentliche Repository dient der Softwaredistribution, Produktdokumentation, Bereitstellung von Screenshots und Versionshistorie. Neue Anwendungsquellcodes und interne Build-Dateien sind nicht zur Veröffentlichung vorgesehen. Bereits veröffentlichte Quelldateien können weiterhin über die Repository-Historie zugänglich sein.
 
 ---
 
-## Build / Source Notes
+## Support & License · Support und Lizenz
 
-The application source files are located in:
+WALTRONE SpaceLens is free to use under the terms of the [WALTRONE Community License](LICENSE).
 
-```text
-waltrone1_spacelens/
-```
+WALTRONE SpaceLens kann gemäß den Bedingungen der [WALTRONE Community License](LICENSE) kostenlos verwendet werden.
 
-The main start file is:
+- [Official website · Offizielle Webseite](https://waltrone.de/)
+- [Support and issue reporting · Support und Fehlermeldungen](https://github.com/waltrone1/waltrone1-spacelens/issues)
+- [Documentation · Dokumentation](docs/)
+- [License · Lizenz](LICENSE)
+- [Changelog · Versionshistorie](CHANGELOG.md)
+- [GitHub Releases](https://github.com/waltrone1/waltrone1-spacelens/releases)
 
-```text
-run.py
-```
+The software is provided as-is, subject to the applicable license terms and statutory rights. Always verify scan results and maintain appropriate backups before making cleanup decisions.
 
-Build-related files for creating a Windows executable are located in:
-
-```text
-py2exe/
-```
-
-Generated build output such as `.exe`, `.zip`, `build/`, `dist/` or release folders should not be committed directly to the repository.
-
-Final release packages should be published through GitHub Releases.
+Die Software wird nach Maßgabe der Lizenzbedingungen und geltenden gesetzlichen Rechte bereitgestellt. Prüfe Analyseergebnisse und stelle geeignete Datensicherungen sicher, bevor du Bereinigungsmaßnahmen durchführst.
 
 ---
 
-## Safety Notes
+**WALTRONE**
 
-waltrone1 SpaceLens is an analysis tool.
+*Software. Mit Charakter.*
 
-It does not automatically delete, move or modify files.
-
-Important notes:
-
-- Large drives can take some time to scan.
-- Protected folders may cause access or permission errors.
-- Network paths can be slower than local drives.
-- Duplicate detection may take longer on large file sets.
-- Always review scan results carefully before deleting or moving files manually.
-- Use only in authorized environments.
-
----
-
-## License
-
-This project is released under the **WALTRONE Community License**.
-
-You may use this tool for free.
-
-However, the following is not allowed without written permission:
-
-- Commercial resale
-- Rebranding
-- Selling modified versions
-- Commercial integration into paid products or services
-- Republishing the project under another name
-- Removing WALTRONE branding or author information
-
-For details, see the `LICENSE` file.
-
----
-
-## About WALTRONE
-
-**WALTRONE** is a GitHub and community project focused on small, useful tools for Windows, automation, productivity and system management.
-
-GitHub handle / domain identity:
-
-```text
-waltrone1
-```
-
-Project brand:
-
-```text
-WALTRONE
-```
-
----
-
-## Support
-
-This tool is free to use.
-
-If you find it useful, you may support the project voluntarily through the official WALTRONE download/support page.
-
----
-
-## Disclaimer
-
-This tool is provided as-is, without warranty of any kind.
-
-Use it at your own risk.
-
-The author is not responsible for data loss, system issues, incorrect scan results, cleanup decisions, deleted files or damages caused by the use of this software.
+**Powerful. Simple. Secure. Independent. Connected.**
